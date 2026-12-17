@@ -3,7 +3,7 @@
 
 package:
   name: r-tidytable
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0670b70de0debf0c08f25be2521c8544953dbc7413ce556ad75652f591721c56
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
